@@ -580,25 +580,45 @@ Respuesta:
 
 ## Pantalla de crear cuenta 
 <img width="677" height="451" alt="image" src="https://github.com/user-attachments/assets/a43ff0d1-fd8d-4a39-9bd0-951db8187253" />
+
 ## Pantalla de inicio de sesion 
+
 <img width="671" height="429" alt="image" src="https://github.com/user-attachments/assets/af348f52-82d1-4b7f-bd73-68ac2634be6d" />
+
 ## Pantalla de menu
+
 <img width="673" height="462" alt="image" src="https://github.com/user-attachments/assets/4ce6274a-17c5-480a-a9db-a6e2858f5489" />
+
 ## Pantalla de venta 
+
 <img width="671" height="456" alt="image" src="https://github.com/user-attachments/assets/90b1d4a2-ee9a-43b5-9541-bc07c677d873" />
+
 ## Pantalla de presupuesto
+
 <img width="671" height="446" alt="image" src="https://github.com/user-attachments/assets/15dadc89-0461-4520-9f70-df32cd15c23d" />
+
 ## Pantalla de Gestion de venta
+
 <img width="670" height="446" alt="image" src="https://github.com/user-attachments/assets/f7f8045e-64e5-412f-bafc-4cd32dfb995f" />
+
 ## Pantalla de Gestion de stock
+
 <img width="689" height="440" alt="image" src="https://github.com/user-attachments/assets/08cebaff-096d-4049-a9f1-8618c7f25111" />
+
 ## Pantalla de Gestion de Historial de movimiento
+
 <img width="683" height="451" alt="image" src="https://github.com/user-attachments/assets/d6f8ef31-c15f-4392-97ec-cc17be7b6edf" />
+
 ## Pantalla de Gestion de Cuenta corriente 
+
 <img width="676" height="442" alt="image" src="https://github.com/user-attachments/assets/319a87c0-827e-46c7-ace6-deb7ec32b507" />
+
 ## Pantalla de Clientes
+
 <img width="680" height="447" alt="image" src="https://github.com/user-attachments/assets/9148cc1b-e570-430c-948b-f7e63730024f" />
+
 ## Pantalla de proveedores
+
 <img width="672" height="437" alt="image" src="https://github.com/user-attachments/assets/b74604bc-5658-4918-bd2f-1eb3407c27f3" />
 
 
