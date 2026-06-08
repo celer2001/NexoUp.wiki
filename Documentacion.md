@@ -577,6 +577,6 @@ Respuesta:
 }
 
 ## Mockups
-<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/77ec3d95-812b-46f5-9739-fbf75a27a36a" />
+<img width="677" height="451" alt="image" src="https://github.com/user-attachments/assets/a43ff0d1-fd8d-4a39-9bd0-951db8187253" />
 
 Pantallas diseñadas en Penpot.
