@@ -1,0 +1,20 @@
+# Testing — NexoUp
+
+## Objetivo
+Documentar las pruebas realizadas sobre la aplicación NexoUp, los casos de prueba, las evidencias de ejecución y los errores identificados.
+
+## Alcance
+- Gestión de clientes
+- Productos y stock
+- Registro de ventas
+
+## Documentación de Testing
+- **Plan de Pruebas:** https://drive.google.com/file/d/1e7pFqjLxg1fDf5q_osycbdlg7dJ3uwBK/view?usp=sharing
+- **Planilla de Casos de Prueba y Evidencias:** 
+https://docs.google.com/spreadsheets/d/1RSUlGMEXbReXrtR5Uovx_9E1znwAxpQNqInlc7wfLgA/edit?usp=sharing
+- **Reporte de Bugs:** 
+
+- **Evidencia de pruebas automatizadas:** [Agregar enlace a las evidencias]
+
+## Trazabilidad
+Los reportes de bugs deben indicar el identificador del caso de prueba relacionado.
