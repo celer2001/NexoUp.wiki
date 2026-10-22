@@ -13,9 +13,12 @@ Documentar las pruebas realizadas sobre la aplicación NexoUp, los casos de prue
 - **Planilla de Casos de Prueba y Evidencias:** 
 https://docs.google.com/spreadsheets/d/1RSUlGMEXbReXrtR5Uovx_9E1znwAxpQNqInlc7wfLgA/edit?usp=sharing
 - **Reporte de Bugs:** 
+BUG-001 - El sistema permite registrar un cliente sin teléfono
+
  [BUG-002 - La anulación de una venta no se guarda]
 https://github.com/celer2001/NexoUp/issues/11
 - [BUG-003 - El estado del cliente desaparece al editarlo]
+https://github.com/celer2001/NexoUp/issues/12
  **Evidencia de pruebas automatizadas:** [Agregar enlace a las evidencias]
 
 ## Trazabilidad
