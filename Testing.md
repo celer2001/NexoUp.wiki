@@ -21,6 +21,7 @@ https://github.com/celer2001/NexoUp/issues/11
 https://github.com/celer2001/NexoUp/issues/12
 
  **Evidencia de pruebas automatizadas:** 
+
 https://drive.google.com/file/d/18q-Pl7zUGY1_2Fsg9PCIbBCa84bFONxC/view?usp=sharing
 
 ## Trazabilidad
