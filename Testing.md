@@ -19,7 +19,9 @@ https://github.com/celer2001/NexoUp/issues/10
 https://github.com/celer2001/NexoUp/issues/11
 - [BUG-003 - El estado del cliente desaparece al editarlo]
 https://github.com/celer2001/NexoUp/issues/12
- **Evidencia de pruebas automatizadas:** [Agregar enlace a las evidencias]
+
+ **Evidencia de pruebas automatizadas:** 
+https://drive.google.com/file/d/18q-Pl7zUGY1_2Fsg9PCIbBCa84bFONxC/view?usp=sharing
 
 ## Trazabilidad
 Los reportes de bugs deben indicar el identificador del caso de prueba relacionado.
