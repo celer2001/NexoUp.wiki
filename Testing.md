@@ -13,7 +13,7 @@ Documentar las pruebas realizadas sobre la aplicación NexoUp, los casos de prue
 - **Planilla de Casos de Prueba y Evidencias:** 
 https://docs.google.com/spreadsheets/d/1RSUlGMEXbReXrtR5Uovx_9E1znwAxpQNqInlc7wfLgA/edit?usp=sharing
 - **Reporte de Bugs:** 
-
+https://github.com/celer2001/NexoUp/issues/11
 - **Evidencia de pruebas automatizadas:** [Agregar enlace a las evidencias]
 
 ## Trazabilidad
