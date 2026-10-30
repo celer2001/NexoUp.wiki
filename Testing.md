@@ -27,5 +27,6 @@ https://drive.google.com/file/d/18q-Pl7zUGY1_2Fsg9PCIbBCa84bFONxC/view?usp=shari
 ## Trazabilidad
 Los reportes de bugs deben indicar el identificador del caso de prueba relacionado.
 - ENLACE A LAS PRUEBAS AUTOMATIZADAS Y QA
+
 https://github.com/celer2001/NexoUp/wiki/Pruebas-Automatizadas-y-QA
 
