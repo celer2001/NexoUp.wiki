@@ -30,3 +30,7 @@ Los reportes de bugs deben indicar el identificador del caso de prueba relaciona
 
 https://github.com/celer2001/NexoUp/wiki/Pruebas-Automatizadas-y-QA
 
+## videos de prueba
+https://drive.google.com/drive/folders/1Lhmm69wdhqOZ8BcRxMDhR4H6zspTzDVU?usp=sharing
+
+
