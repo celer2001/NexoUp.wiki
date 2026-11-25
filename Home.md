@@ -9,7 +9,7 @@ Aplicación web diseñada para facilitar la gestión de pequeños comercios, kio
 ## Alcance y limitaciones
 - **Incluye:** gestión de ventas, comprobantes, productos, stock, clientes, cuentas corrientes, proveedores, medios de pago y movimientos/reportes financieros.
 - **No incluye:** pagos online ni integración bancaria.
-- **Condiciones:** requiere conexión a internet para acceder y sincronizar datos, y funciona en navegadores web modernos (Google Chrome, Microsoft Edge y Mozilla Firefox).
+- **Condiciones:**  funciona en navegadores web modernos (Google Chrome, Microsoft Edge y Mozilla Firefox).
 
 ## Integrantes del equipo
 
