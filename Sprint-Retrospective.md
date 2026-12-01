@@ -10,6 +10,7 @@
 - Mejor estimación de tiempos.
 - Mayor seguimiento de tareas.
 
+
 ## Acciones
 
 - Mantener reuniones periódicas.
