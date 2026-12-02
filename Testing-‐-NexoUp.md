@@ -14,7 +14,7 @@ Documentar el proceso de aseguramiento de la calidad (QA) de la aplicacion **Nex
 - **Planilla de Casos de Prueba y Evidencias:** 
 https://docs.google.com/spreadsheets/d/1RSUlGMEXbReXrtR5Uovx_9E1znwAxpQNqInlc7wfLgA/edit?usp=sharing
 
-## videos de prueba
+- **Videos de prueba** 
 https://drive.google.com/drive/folders/1Lhmm69wdhqOZ8BcRxMDhR4H6zspTzDVU?usp=sharing
 
 - **Reporte de Bugs e Issuess:** 
