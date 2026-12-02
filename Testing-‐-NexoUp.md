@@ -5,6 +5,7 @@ Documentar el proceso de aseguramiento de la calidad (QA) de la aplicacion **Nex
 
 ## Alcance
 **Módulos funcionales evaluados:** Gestion de clientes,Productos y Stock, Registro de ventas.
+
 **Niveles y tipos de prueba:** pruebas funcionales manuales, pruebas de API REST( Postman), pruebas unitarias/integración backend (JUnit/Mockito), pruebas E2E (Playwright) y auditoría de accesibilidad (Lighthouse).
 
 ## Documentación y Evidencias 
