@@ -53,3 +53,4 @@ La estrategia respeta la pirámide de automatización priorizando pruebas rápid
  Las evidencias se encuentran en la carpeta de Drive `Accesibilidad`.
 
 * **Issues de Accesibilidad:** Los hallazgos y puntos de mejora se encuentran registrados como *Issues* en este repositorio bajo la etiqueta `accesibilidad`.
+( https://github.com/celer2001/NexoUp/issues/13 )
