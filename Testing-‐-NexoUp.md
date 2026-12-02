@@ -14,6 +14,9 @@ Documentar el proceso de aseguramiento de la calidad (QA) de la aplicacion **Nex
 - **Planilla de Casos de Prueba y Evidencias:** 
 https://docs.google.com/spreadsheets/d/1RSUlGMEXbReXrtR5Uovx_9E1znwAxpQNqInlc7wfLgA/edit?usp=sharing
 
+## videos de prueba
+https://drive.google.com/drive/folders/1Lhmm69wdhqOZ8BcRxMDhR4H6zspTzDVU?usp=sharing
+
 - **Reporte de Bugs e Issuess:** 
 cada defecto registrado en GitHub en Issues indica su identidicador, severidad,pasos de reproduccion y el caso de prueba asociado:
 - [BUG-001]- El sistema permite registrar un cliente sin teléfono]
@@ -28,7 +31,5 @@ https://github.com/celer2001/NexoUp/issues/12
 
 https://github.com/celer2001/NexoUp/wiki/Pruebas-Automatizadas-y-QA
 
-## videos de prueba
-https://drive.google.com/drive/folders/1Lhmm69wdhqOZ8BcRxMDhR4H6zspTzDVU?usp=sharing
 
 
