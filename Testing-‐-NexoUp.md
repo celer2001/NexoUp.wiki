@@ -26,8 +26,9 @@ https://github.com/celer2001/NexoUp/issues/11
 - [BUG-003] - El estado del cliente desaparece al editarlo]
 https://github.com/celer2001/NexoUp/issues/12
 
-## Estrategia de Automatización, Ejecución y Accesibilidad
-
+## Trazabilidad
+* Cada reporte de bug en GitHub Issues debe indicar el identificador del caso de prueba (TC) relacionado para mantener la trazabilidad entre el defecto detectado, la prueba ejecutada y su corrección. 
+* El detalle de la Matriz de Trazabilidad (casos manuales, pruebas automatizadas, resultados y bugs asociados) se encuentra en la planilla y en la página [Pruebas Automatizadas y QA].
 
 https://github.com/celer2001/NexoUp/wiki/Pruebas-Automatizadas-y-QA
 
