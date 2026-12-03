@@ -44,12 +44,15 @@ https://drive.google.com/drive/folders/1myF2Lv_J0U4l2EnD8oOaQe98fCY5-5T6?usp=dri
 ## Estrategia de Automatización (Pirámide de Pruebas)
 La estrategia respeta la pirámide de automatización priorizando pruebas rápidas y aisladas en la base, y reservando las pruebas de interfaz para los flujos críticos.
 
-* **Capa Unitaria / Integración Backend — 6 tests (`AUT-BE-01` a `AUT-BE-06`):** Pruebas con **JUnit 5 / Mockito** sobre modelos, servicios y controladores contra base de datos de prueba[cite: 1, 33]. *Justificación:* alta velocidad de ejecución, aislamiento y bajo costo de mantenimiento.
+* **Capa Unitaria / Integración Backend —:
+** Pruebas con **JUnit 5 / Mockito** sobre modelos, servicios y controladores contra base de datos de prueba[cite: 1, 33]. *Justificación:* alta velocidad de ejecución, aislamiento y bajo costo de mantenimiento.
 
-* **Capa API / Caja Negra — 16 tests (`AUT-API-01` a `AUT-API-16`):** Pruebas con **Postman / Newman** sobre endpoints HTTP (CRUD de clientes, productos y ventas, más validaciones negativas).
+* **Capa API / Caja Negra — : 
+** Pruebas con **Postman / Newman** sobre endpoints HTTP (CRUD de clientes, productos y ventas, más validaciones negativas).
  *Justificación:* ejecución repetitiva y determinista para validar contratos REST antes de la integración con UI.
 
-* **Capa UI / E2E — 7 tests (`AUT-E2E-01` a `AUT-E2E-07`):** Pruebas end-to-end con **Playwright** (TypeScript y Page Object Model) sobre el navegador real. 
+* **Capa UI / E2E — :**
+ Pruebas end-to-end con **Playwright** (TypeScript y Page Object Model) sobre el navegador real. 
 *Justificación:* se limita estrictamente a los flujos críticos de negocio en React para evitar suites lentas y frágiles.
 
 ## Accesibilidad
