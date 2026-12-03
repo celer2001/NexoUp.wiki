@@ -9,7 +9,7 @@ Documentar el proceso de aseguramiento de la calidad (QA) de la aplicacion **Nex
 **Niveles y tipos de prueba:** pruebas funcionales manuales, pruebas de API REST( Postman), pruebas unitarias/integración backend (JUnit/Mockito), pruebas E2E (Playwright) y auditoría de accesibilidad (Lighthouse).
 
 ## Documentación y Evidencias 
-- **Plan de Pruebas:** [Ver documento en DRIVE] (https://drive.google.com/file/d/12Qr0OlSOU0Z41AGNNPXDgpjFDXSEI3VM/view?usp=drive_link)
+- **Plan de Pruebas:** [Ver documento en DRIVE] https://drive.google.com/file/d/12Qr0OlSOU0Z41AGNNPXDgpjFDXSEI3VM/view?usp=drive_link
 
 - **Planilla de Casos de Prueba y Evidencias:** 
 https://docs.google.com/spreadsheets/d/1RSUlGMEXbReXrtR5Uovx_9E1znwAxpQNqInlc7wfLgA/edit?usp=sharing
