@@ -7,8 +7,8 @@ https://drive.google.com/drive/folders/1GjtJQkGczlh5kGDIRCqRzRJrKmh8fwAm?usp=sha
 
 **API (Postman / Newman + Reportes HTML):** https://drive.google.com/drive/folders/16X9rv43IaY4z71mwwPqgxkgLLKdXGOYh?usp=drive_link
 
-**E2E (Playwright):
-**https://drive.google.com/drive/folders/1_1AgR1gUY3tz4sZ5YbJI3QXO3ALYot8S?usp=drive_link
+**E2E (Playwright):**
+https://drive.google.com/drive/folders/1_1AgR1gUY3tz4sZ5YbJI3QXO3ALYot8S?usp=drive_link
 
 **Accesibilidad ( Lighthouse):** https://drive.google.com/drive/folders/1owVqvuWSolhTuM4ax-cpMsKiXaMeQ__u?usp=drive_link
 
