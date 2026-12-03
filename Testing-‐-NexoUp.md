@@ -12,10 +12,22 @@ Documentar el proceso de aseguramiento de la calidad (QA) de la aplicacion **Nex
 - **Plan de Pruebas:** [Ver documento en DRIVE] https://drive.google.com/file/d/12Qr0OlSOU0Z41AGNNPXDgpjFDXSEI3VM/view?usp=drive_link
 
 - **Planilla de Casos de Prueba y Evidencias:** 
-https://docs.google.com/spreadsheets/d/1RSUlGMEXbReXrtR5Uovx_9E1znwAxpQNqInlc7wfLgA/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1xtWoXlKwjqDoKcIS3ZAxj3ErPozxQZWDgSeRy5netzU/edit?usp=drive_link
 
 - **Videos de prueba** 
 https://drive.google.com/drive/folders/1Lhmm69wdhqOZ8BcRxMDhR4H6zspTzDVU?usp=sharing
+
+- **pruebas manuales** 
+- [Producto y Stock_Evidencia]
+https://drive.google.com/drive/folders/1t0LMK7kwoVMPLpux9JjJhRrgw2fQIRNx?usp=drive_link
+
+-[Venta_Evidencia] 
+https://drive.google.com/drive/folders/1_qycL71QLKcMPOdr2Nwp-fw4hWKI68Pu?usp=drive_link
+
+-[Cliente_Evidencia]
+https://drive.google.com/drive/folders/1QANjtvZELCWVXLY8eiP3RpXuydD3FmS2?usp=drive_link
+
+
 
 - **Reporte de Bugs e Issuess:** 
 cada defecto registrado en GitHub en Issues indica su identidicador, severidad,pasos de reproduccion y el caso de prueba asociado:
