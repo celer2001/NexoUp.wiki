@@ -17,14 +17,14 @@ https://docs.google.com/spreadsheets/d/1xtWoXlKwjqDoKcIS3ZAxj3ErPozxQZWDgSeRy5ne
 - **Videos de prueba** 
 https://drive.google.com/drive/folders/1Lhmm69wdhqOZ8BcRxMDhR4H6zspTzDVU?usp=sharing
 
-- **pruebas manuales** 
+## Pruebas Manuales
 - [Producto y Stock_Evidencia]
 https://drive.google.com/drive/folders/1t0LMK7kwoVMPLpux9JjJhRrgw2fQIRNx?usp=drive_link
 
--[Venta_Evidencia] 
+- [Venta_Evidencia] 
 https://drive.google.com/drive/folders/1_qycL71QLKcMPOdr2Nwp-fw4hWKI68Pu?usp=drive_link
 
--[Cliente_Evidencia]
+- [Cliente_Evidencia]
 https://drive.google.com/drive/folders/1QANjtvZELCWVXLY8eiP3RpXuydD3FmS2?usp=drive_link
 
 
